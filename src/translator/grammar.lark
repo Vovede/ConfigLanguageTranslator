@@ -1,0 +1,31 @@
+
+start: statement*
+
+?statement: constant_declaration
+
+constant_declaration: NAME "is" value
+
+?value: NUMBER                  -> number
+      | NAME                    -> reference
+      | array
+      | dictionary
+      | addition
+      | sqrt_call
+      | min_call
+
+array: "({" [value_list] "})"
+value_list: value ("," value)*
+
+dictionary: "table(" [pair_list] ")"
+pair_list: pair ("," pair)*
+pair: NAME "=>" value
+
+addition: "|" "+" value value "|"
+sqrt_call: "sqrt(" value ")"
+min_call: "min(" value_list ")"
+
+NAME: /[A-Z]+/
+NUMBER: /0[oO][0-7]+/
+
+%import common.WS
+%ignore WS
