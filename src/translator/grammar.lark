@@ -22,7 +22,7 @@ pair: NAME "=>" value
 
 addition: "|" "+" value value "|"
 sqrt_call: "sqrt(" value ")"
-min_call: "min(" value_list ")"
+min_call: "min(" value "," value ("," value)* ")"
 
 NAME: /[A-Z]+/
 NUMBER: /0[oO][0-7]+/

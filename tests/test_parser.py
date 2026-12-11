@@ -35,6 +35,7 @@ def test_valid_syntax(source):
         "PORT is sqrt()",
         "PORT is min()",
         "PORT is |+ 0o1|",
+        "PORT is min(0o10)",
     ],
 )
 def test_invalid_syntax(source):
