@@ -1,4 +1,4 @@
-
+"""Тесты вычисления выражений и констант."""
 import pytest
 
 from src.translator.parser import parse_text

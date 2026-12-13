@@ -1,4 +1,4 @@
-
+"""Точка входа CLI-приложения транслятора."""
 import argparse
 import sys
 from pathlib import Path

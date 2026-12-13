@@ -1,4 +1,4 @@
-
+"""Преобразование дерева разбора в Python-объекты."""
 from lark import Transformer
 
 

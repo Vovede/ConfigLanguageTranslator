@@ -1,4 +1,4 @@
-
+"""Тесты сериализации данных в TOML."""
 import tomllib
 
 import toml

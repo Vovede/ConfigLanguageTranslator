@@ -1,4 +1,4 @@
-
+"""Тесты синтаксического анализатора."""
 import pytest
 from lark.exceptions import UnexpectedInput
 

@@ -1,4 +1,4 @@
-
+"""Тесты преобразования дерева разбора."""
 import pytest
 
 from src.translator.parser import parse_text

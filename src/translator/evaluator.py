@@ -1,4 +1,4 @@
-
+"""Вычисление выражений и констант конфигурационного языка."""
 import math
 
 from lark import Tree
@@ -12,6 +12,7 @@ class Evaluator:
     """Вычисляет значения и управляет константами."""
 
     def __init__(self):
+        """Инициализирует хранилище объявленных констант."""
         self.constants = {}
 
     def evaluate_program(self, tree):

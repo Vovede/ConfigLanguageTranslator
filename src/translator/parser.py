@@ -1,3 +1,4 @@
+"""Разбор исходного текста конфигурационного языка."""
 from pathlib import Path
 
 from lark import Lark, Tree
