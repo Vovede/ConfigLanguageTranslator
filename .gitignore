@@ -33,3 +33,5 @@ Thumbs.db
 
 # Generated files
 output.toml
+server.toml
+game.toml
