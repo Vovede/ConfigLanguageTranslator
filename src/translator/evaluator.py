@@ -3,6 +3,8 @@ import math
 
 from lark import Tree
 
+MIN_FUNCTION_ARGUMENTS = 2
+
 
 class EvaluationError(Exception):
     """Ошибка вычисления конфигурационного выражения."""
@@ -97,7 +99,7 @@ class Evaluator:
     def eval_min_call(self, items):
         """Находит минимальное из двух или более чисел."""
         values = [self.evaluate(item) for item in items]
-        if len(values) < 2 or not all(
+        if len(values) < MIN_FUNCTION_ARGUMENTS or not all(
             self.is_number(value) for value in values
         ):
             raise EvaluationError("Некорректные аргументы min")

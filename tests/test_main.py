@@ -1,9 +1,10 @@
 """Тесты интерфейса командной строки."""
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
-import tomllib
+ARGPARSE_ERROR_EXIT_CODE = 2
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -75,5 +76,5 @@ def test_main_reports_missing_output_argument():
         check=False,
     )
 
-    assert result.returncode == 2
+    assert result.returncode == ARGPARSE_ERROR_EXIT_CODE
     assert "--output" in result.stderr

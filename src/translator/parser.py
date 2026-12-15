@@ -3,7 +3,6 @@ from pathlib import Path
 
 from lark import Lark, Tree
 
-
 GRAMMAR_PATH = Path(__file__).parent / "grammar.lark"
 
 

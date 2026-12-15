@@ -5,7 +5,7 @@ from pathlib import Path
 
 from lark.exceptions import UnexpectedInput
 
-from src.translator.evaluator import Evaluator, EvaluationError
+from src.translator.evaluator import EvaluationError, Evaluator
 from src.translator.parser import parse_text
 from src.translator.serializer import serialize_to_toml
 
